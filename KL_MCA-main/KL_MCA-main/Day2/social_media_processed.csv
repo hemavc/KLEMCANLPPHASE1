@@ -1,0 +1,11 @@
+post_id,text,cleaned_text,tokens
+1,Hiiii!!! Python is soooo amazing 😍 #Python,hii python is soo amazing :smiling_face_with_heart eyes: python,"['hii', 'python', 'is', 'soo', 'amazing', 'smiling_face_with_heart', 'eyes', 'python']"
+2,I love NLP. It is gr8 for AI development.,i love nlp it is great for ai development,"['i', 'love', 'nlp', 'it', 'is', 'great', 'for', 'ai', 'development']"
+3,Visit https://example.com for more information.,visit for more information,"['visit', 'for', 'more', 'information']"
+4,Contact me at student@gmail.com,contact me at,"['contact', 'me', 'at']"
+5,This product is not good 😡😡,this product is not good :enraged_face::enraged_face:,"['this', 'product', 'is', 'not', 'good', 'enraged_face', 'enraged_face']"
+6,Python is easy and useful for beginners.,python is easy and useful for beginners,"['python', 'is', 'easy', 'and', 'useful', 'for', 'beginners']"
+7,Learning NLP is very interesting!!! #AI,learning nlp is very interesting ai,"['learning', 'nlp', 'is', 'very', 'interesting', 'ai']"
+8,u r doing gr8 work with Python,you are doing great work with python,"['you', 'are', 'doing', 'great', 'work', 'with', 'python']"
+9,The mobile is excellent 😍😍😍,the mobile is excellent :smiling_face_with_heart eyes::smiling_face_with_heart eyes:,"['the', 'mobile', 'is', 'excellent', 'smiling_face_with_heart', 'eyes', 'smiling_face_with_heart', 'eyes']"
+10,I am not happy with the service.,i am not happy with the service,"['i', 'am', 'not', 'happy', 'with', 'the', 'service']"

@@ -1,0 +1,3 @@
+Natural Language Processing is interesting.
+Python is useful for NLP.
+Text cleaning is an important preprocessing step.
